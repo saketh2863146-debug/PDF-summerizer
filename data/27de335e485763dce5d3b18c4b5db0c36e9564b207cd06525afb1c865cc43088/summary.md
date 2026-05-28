@@ -1,0 +1,65 @@
+- **Key Clauses**  
+  - Users must agree to these Terms by registering or making purchases.  
+  - ShopHub Global reserves the right to correct pricing or product description errors.  
+  - A tiered commission structure applies to sellers based on product category.  
+  - Binding arbitration is mandatory for unresolved disputes.  
+  - User-generated content grants ShopHub a perpetual, royalty-free license to use, reproduce, and distribute it.  
+  - Governing law is Delaware, USA; no conflict-of-law provisions apply.  
+
+- **User Obligations**  
+  - Must be 18+ or have parental consent to create an account.  
+  - Provide accurate, current, and complete personal information.  
+  - Maintain strict password confidentiality; liable for all account activity.  
+  - Cannot transfer or assign account rights.  
+  - Must not post counterfeit goods, hate speech, explicit material, spam, or IP-violating content.  
+  - Must prepay return shipping costs.  
+  - Responsible for international customs duties and taxes.  
+  - Must report lost/damaged packages within 14 days.  
+
+- **Company Rights**  
+  - May correct pricing, product info, or inventory errors at any time.  
+  - May suspend or terminate accounts for violations without notice.  
+  - Holds a perpetual, royalty-free license to use, reproduce, and distribute any user-submitted content.  
+  - May enforce binding arbitration to resolve disputes.  
+  - May adjust commission rates or fees with notice (implied by “effective date” structure).  
+  - May apply restocking fees per return policy.  
+
+- **Fees / Charges (if present)**  
+  - **Seller Fees (Commission + Processing):**  
+    - Electronics: 8% + 2.9% + $0.30  
+    - Fashion: 12% + 2.9% + $0.30  
+    - Home & Garden: 10% + 2.9% + $0.30  
+    - Books & Media: 15% + 2.9% + $0.30  
+    - Sports: 11% + 2.9% + $0.30  
+  - **Shipping Fees (Buyer Pays):**  
+    - Standard: $5.99 | Express: $12.99 | Overnight: $24.99 | International: $29.99  
+  - **Insurance:** 1% of item value for shipments over $500 (optional).  
+  - **Restocking Fees:** Applied per return category (e.g., 15% for opened electronics, 50% for used clothing).  
+
+- **Termination Conditions**  
+  - ShopHub may terminate or suspend accounts at any time for breach of terms, including prohibited content, fraud, or misuse.  
+  - No explicit notice period required for termination.  
+  - Users may close accounts, but remain liable for obligations incurred prior to closure.  
+
+- **Hidden / Risky Clauses**  
+  - **Forced Arbitration:** All disputes must go through binding arbitration under JAMS rules (Section 7.2), waiving the right to a jury trial or class action.  
+  - **Overbroad IP License:** Users grant ShopHub a “perpetual, royalty-free” license to use, reproduce, and distribute their content — even after account deletion — with no opt-out.  
+  - **Liability Waiver:** ShopHub disclaims responsibility for:  
+    - Pricing errors  
+    - Lost/damaged goods after carrier handoff  
+    - International customs fees  
+    - Weather delays  
+    - Misuse of items by customers  
+  - **No Refund for Misuse:** ShopHub denies refunds for damage caused by “customer misuse,” a vague term open to subjective interpretation.  
+  - **No Class Action Waiver Implied:** Arbitration clause likely prohibits class actions — standard in aggressive T&Cs but not explicitly stated.  
+
+- **Important Deadlines or Conditions**  
+  - **Return Windows:**  
+    - Electronics: 30 days  
+    - Clothing: 60 days  
+    - Perishables/Digital/Final Sale: Not returnable (no window)  
+  - **Damage/Loss Reporting:** Must be reported within **14 days** of delivery.  
+  - **Refund Processing:** Completed within **5–7 business days** after inspection.  
+  - **Support Response:** 24 hours for initial complaint submission.  
+  - **Arbitration Timeline:** Up to **30 days** after escalation (Stage 5).  
+  - **Account Tier Eligibility:** Gold (50+ purchases), Platinum (200+ purchases) — thresholds are cumulative, not annual.
